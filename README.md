@@ -1,3 +1,7 @@
+<div align="right">
+  <a href="README.en.md">🇬🇧 Read in English</a>
+</div>
+
 # ¡Hola! Soy Tobias Uriel Barmaimon Molina 👋
 
 Soy **Analista en Sistemas** y estudiante de la **Licenciatura en Informática** (Universidad Siglo 21), con diplomaturas en **Python** y **desarrollo web**.  
